@@ -1,0 +1,16 @@
+GITHUB UPLOAD GUIDE
+
+1. Extract this ZIP file.
+2. Open your GitHub repository named 2023-UAM-4639.
+3. Click Add file -> Upload files.
+4. Open the extracted folder and select ALL items inside it, including the lib folder.
+5. Drag the selected items into GitHub's upload area.
+6. Use this commit message:
+   Upload FreshCart Flutter Project
+7. Click Commit changes.
+
+IMPORTANT:
+Upload the extracted folder contents, not the ZIP file itself.
+Check that lib/main.dart is included before committing.
+This package has not been uploaded to your GitHub account.
+Add real app screenshots after running the app.
